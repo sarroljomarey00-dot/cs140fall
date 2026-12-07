@@ -10,6 +10,15 @@
     box-sizing: border-box;
 }
 
+.main-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+    padding: 20px 40px;
+    background-color:#fbefd6 ;
+}
+
+
 body{
     margin: 0;
     padding: 0;
@@ -127,6 +136,24 @@ h3{
     text-shadow: none;
 }
 
+.sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 20px;
+    text-align: left;
+}
+
+.sidebar h2{
+    text-align: left;
+    margin-top: 0;
+}
+
+.sidebar p{
+    font-size: 20px;
+    font-family: "Jost", sans-serif;
+}
+
 .main-photo img{
     display: block;
     width: 100%;
@@ -172,6 +199,27 @@ h3{
     box-shadow: 5px 6px 3px #0B0B0B;
 }
 
+.content{
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.traditional-card{
+    display: flex;
+    flex-direction: column;
+    background-color: #F8F6E9;
+    border: 3px solid #F4C430;
+    border-radius: 10px;
+    margin: 0;
+    padding: 14px;
+    box-sizing: border-box;
+    text-align: center;
+    color: black;
+    box-shadow: 5px 6px 3px #0B0B0B;
+}
+
 .food-card img{
     width: 100%;
     height: 200px;
@@ -179,6 +227,29 @@ h3{
     border: 2px solid black;
     border-radius: 8px;
 }
+
+.traditional-card img{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+.traditional-card figcaption{
+   margin-top: 12px;
+}
+
+.traditional-card h3 {
+  margin: 5px 0 8px 0;
+}
+
+.traditional-card p {
+  margin: 0;
+  line-height: 1.4;
+  font-family: "Jost", sans-serif;
+}
+
 
 .food-card figcaption{
     padding: 0 40px;
@@ -200,11 +271,30 @@ footer{
     padding: 20px;
     width: 100%; 
     border: solid #0B0B0B 4px;
-    box-sizing: border-box
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
 }
 
 .footer-site p{
     color: #F8F6E9;
+    display: flex;
+    flex-direction: column;
+}
+
+footer a{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none; 
+    text-decoration: none;
+    font-size: 26px;
+}
+
+footer a:hover{
+    color: #f4C430;
+    text-decoration: underline;
 }
 
 
@@ -257,6 +347,21 @@ footer{
         max-width: 100%;
         height: auto;
         display: block;
+    }
+
+    .main-content {
+    flex-direction: column;
+    padding: 20px;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: static;   
+    }
+
+    .content {
+        width: 100%;
+        grid-template-columns: 1fr; 
     }
 
 }

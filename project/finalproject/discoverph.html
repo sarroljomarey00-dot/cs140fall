@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="images/fiv.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
+
 <body>
     <header class="web-header">
-        <h1><a href="discoverph.html" class="main-page">Discover Filipino Food</a></h1>
+        <h1 id="top-page"><a href="discoverph.html" class="main-page">Discover Filipino Food</a></h1>
         <nav class="main-nav">
-            <ul>    
+            <ul>
                 <li><a href="discoverph.html" class="active">Home</a></li>
                 <li><a href="traditional.html">Traditional</a></li>
                 <li><a href="street.html">Street</a></li>
-                <li><a href="dissert.html">Dissert</a></li> 
+                <li><a href="dessert.html">Dessert</a></li>
                 <li><a href="famous.html">Famous</a></li>
                 <li><a href="cuisine.html">Cuisine</a></li>
             </ul>
@@ -24,13 +27,18 @@
     </header>
     <div class="wrapper">
         <aside class="topbar">
-            <figure class="main-photo">
+            <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/crkOBp7Q-Ao?si=zb2l2XpzwiO2wnUH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+            <!-- <figure class="main-photo">
                 <img src="images/mainpage.png" alt="introduction of food in PH" class="main-image"> 
-            </figure>
+            </figure> -->
             <h2>A taste of Filipino Food</h2>
             <p>
-                Experience the delicious food of Filipino cuisine! Discover traditional dishes passed down through generations to genarations, exciting street foods found in busy markets, famous Filipino favorites, and sugary sweet desserts that bring joy to every occasion. Whether you are exploring Filipino food for the first time or remembering the taste of home, there is always something delicious to discover. 
-            </p>  
+                Experience the delicious food of Filipino cuisine! Discover traditional dishes passed down through
+                generations to genarations, exciting street foods found in busy markets, famous Filipino favorites, and
+                sugary sweet desserts that bring joy to every occasion. Whether you are exploring Filipino food for the
+                first time or remembering the taste of home, there is always something delicious to discover.
+            </p>
             <h3 class="section-divider">Come and explore the taste of the Philippines!</h3>
         </aside>
         <main class="content-row">
@@ -40,23 +48,29 @@
             </figure>
 
             <figure class="food-card">
-                <img src="images/streetfood.png" alt="photo of street food" >
+                <img src="images/streetfood.png" alt="photo of street food">
                 <figcaption><a href="street.html" class="transition">Street Food</a></figcaption>
             </figure>
 
             <figure class="food-card">
                 <img src="images/desserts.png" alt="photo of Desserts">
-                <figcaption><a href="dissert.html" class="transition">Desserts</a></figcaption>
+                <figcaption><a href="dessert.html" class="transition">Desserts</a></figcaption>
             </figure>
 
-             <figure class="food-card">
+            <figure class="food-card">
                 <img src="images/famousfood.png" alt="photo of famous food">
                 <figcaption><a href="famous.html" class="transition">Famous Food</a></figcaption>
             </figure>
+
+            <p>
+                Philippines Cuisine
+            </p>
         </main>
     </div>
     <footer class="footer-site">
+        <a href="#top-page"> back to top </a>
         <p>&copy; Jomarey Sarrol 2026</p>
     </footer>
 </body>
+
 </html>
