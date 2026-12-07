@@ -178,7 +178,8 @@ h3 {
     margin: 40px auto;
 }
 
-.topbar p, h4 {
+.topbar p,
+h4 {
     text-align: center;
     max-width: 850px;
     margin: 0 auto 20px auto;
@@ -193,11 +194,11 @@ h4 {
     margin-top: 45px;
 }
 
-.topbar a{
+.topbar a {
     color: black;
 }
 
-.topbar a:hover{
+.topbar a:hover {
     color: #16A34A;
     text-decoration: none;
 }
@@ -399,12 +400,11 @@ footer a:hover {
     box-shadow: 4px 4px 0px #222222;
     padding: 16px 30rem;
     font-size: 1.3rem;
-    font-size: 22px;
 }
 
 .direction-link a:hover {
     color: #16A34A;
-    font-size: 22px;
+    font-size: 1.3rem;
 }
 
 
@@ -473,5 +473,29 @@ footer a:hover {
         width: 100%;
         grid-template-columns: 1fr;
     }
+
+    .direction-link {
+        width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    .direction-link a {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 14px;
+        padding: 12px 16px;
+        word-wrap: break-word;
+        font-size: 1.3rem;
+    }
+
+    .street-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        padding: 12px;
+    }
+
 
 }
