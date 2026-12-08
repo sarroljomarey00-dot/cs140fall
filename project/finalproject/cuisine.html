@@ -3,12 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/fiv.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <header class="web-header">
-    <h1><a href="discoverph.html" class="main-page">Discover Filipino Food</a></h1>
+    <h1 id="top-page"><a href="discoverph.html" class="main-page">Discover Filipino Food</a></h1>
     <nav class="main-nav">
         <ul>    
             <li><a href="discoverph.html">Home</a></li>
@@ -22,11 +25,46 @@
 </header>
 <div class="wrapper"> 
     <main>
-        
+        <iframe class="frame-position" width="560" height="315" src="https://www.youtube.com/embed/4nS1wlmmFaA?si=3jCUWQHvS3pEovil&amp;start=26" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        <form>  
+           <fieldset class="spacing">
+               <legend class="color-name">Survey</legend>
+               <div class="form-row">
+                   <label for="name">Name:</label>
+                   <input type="text" id="name" name="fname" placeholder="Name">
+               </div>   
+               <div class="form-row">
+                   <label for="email">Email:</label>
+                   <input type="email" id="email" name="emailadd" placeholder="name@go.byu.edu">
+               </div>
+               <div class="check-row">
+                   <div class="spacer">Gender:</div>
+                   <label> <input type="radio" id="male" name="gender">Male</label>
+                   <label><input type="radio" id="female" name="gender">Female</label>
+               </div>
+               <div class="form-row">
+                   <label for="fav">Favorite Class</label>
+                   <select id="fav" name="favclass">
+                       <option disabled hidden selected>Choose one</option> 
+                       <option value="Cs101">CS101</option> 
+                       <option value="Cs140">Cs140</option> 
+                       <option value="EIL320">EIL320</option> 
+                   </select>
+               </div>
+               <div class="form-row">
+               <div class="spacer"></div>
+               <input type="submit" id="submit" value="Finish?">
+               </div>
+           </fieldset>
+       </form>
     </main>
 </div>
     <footer class="footer-site">
+        <a href="#top-page"> back to top </a>
         <p>&copy; Jomarey Sarrol 2026</p>
+        <p>Built for CS140-Web Design</p>
+        <p>Brigham Young University-Hawaii </p>
     </footer>
 </body>
 </html>
