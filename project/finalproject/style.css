@@ -194,11 +194,13 @@ h4 {
     margin-top: 45px;
 }
 
-.topbar a {
+.topbar a,
+.flex-adjust a {
     color: black;
 }
 
-.topbar a:hover {
+.topbar a:hover,
+.flex-adjust a:hover {
     color: #16A34A;
     text-decoration: none;
 }
