@@ -57,22 +57,31 @@
                     </div>
                     <div class="check-row">
                         <div class="spacer">Gender:</div>
-                        <label> <input type="radio" id="male" name="gender">Male</label>
-                        <label><input type="radio" id="female" name="gender">Female</label>
+                        <label><input type="radio" id="male" name="gender" value="male"> Male</label>
+                        <label><input type="radio" id="female" name="gender" value="female"> Female</label>
                     </div>
                     <div class="form-row">
-                        <label for="fav">Favorite Class</label>
+                        <label for="fav">Have you tried Filipino Food?</label>
                         <select id="fav" name="favclass">
                             <option disabled hidden selected>Choose one</option>
-                            <option value="Cs101">CS101</option>
-                            <option value="Cs140">Cs140</option>
-                            <option value="EIL320">EIL320</option>
+                            <option value="yes">YES</option>
+                            <option value="no">NO</option>
                         </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="name">If yes, what Filipino Food have you tried? (check all that apply)</div>
+                        <input type="checkbox" id="food1" name="adobo" value="adobo">
+                        <label for="food1"> Adobo </label>
+                        <input type="checkbox" id="food2" name="sinigang" value="sinigang">
+                        <label for="food2"> Sinigang </label>
+                        <input type="checkbox" id="food3" name="bulalo" value="bulalo">
+                        <label for="food3"> Bulalo </label><br>
                     </div>
                     <div class="form-row">
                         <div class="spacer"></div>
                         <input type="submit" id="submit" value="Finish?">
                     </div>
+                </fieldset>
                 </fieldset>
             </form>
         </main>
