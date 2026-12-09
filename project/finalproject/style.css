@@ -195,14 +195,17 @@ h4 {
 }
 
 .topbar a,
-.flex-adjust a {
+.flex-adjust a,
+.sidebar a {
     color: black;
+    text-decoration: none;
 }
 
 .topbar a:hover,
-.flex-adjust a:hover {
+.flex-adjust a:hover,
+.sidebar a:hover {
     color: #16A34A;
-    text-decoration: none;
+    text-decoration:underline;
 }
 
 .content-row {
@@ -472,6 +475,97 @@ td[rowspan] {
     color: white;
 }
 
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 700px;
+    margin:0 auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.img-top {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 65%;
+}
+
+.gallery figure {
+    margin: 0;
+    border: 4px solid #8b1a1a;
+    border-radius: 8px;
+    background: #fff;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.gallery figcaption{
+    font-size: 25px;
+}
+
+form {
+    max-width: 75%;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background-color: #e8f0fe;
+}
+
+legend{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.color-name{
+    color: #800020;
+    font-size: 30px;
+}
+
+fieldset {
+    margin-top: 25px;
+    border-color: #f4C430;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 16px;
+    width: 100%;
+    background-color: #800020;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+button:hover{
+    background-color: #F4C430;
+    color: #0B0B0B;
+}
 
 @media (max-width: 600px) {
     .web-header {
@@ -592,4 +686,23 @@ td[rowspan] {
         padding: 6px 3px;
     }
 
+    form{
+        max-width: 100%
+    };
+
+    .half{
+        display: block;
+        width: 100%;
+    }
+
+    .left{
+        margin-right: 0;
+    }
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+
+    .img-top{
+        width: 100%;
+    }
 }

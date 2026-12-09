@@ -43,45 +43,74 @@
                     dishes to festive celebrations, food plays an important role in Filipino family life and
                     hospitality.
                 </p>
+                <div class="gallery">
+                    <figure class="img-top">
+                        <img src="images/people.png" alt="traditional">
+                        <figcaption>Traditional Filipino feast</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/peeplestreet.png" alt="street">
+                        <figcaption>Filipino street food</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/dessertpeople.png" alt="dessert">
+                        <figcaption>Filipino sweets desserts</figcaption>
+                    </figure>
+                </div>
             </aside>
-            <form>
+            <form action="#" method="get">
                 <fieldset class="spacing">
                     <legend class="color-name">Survey</legend>
-                    <div class="form-row">
-                        <label for="name">Name:</label>
-                        <input type="text" id="name" name="fname" placeholder="Name">
+
+                    <div class="two-col">
+                        <div class="form-row">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="fname" placeholder="Name">
+                        </div>
+                        <div class="form-row">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="emailadd" placeholder="name@go.byu.edu">
+                        </div>
                     </div>
-                    <div class="form-row">
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="emailadd" placeholder="name@go.byu.edu">
-                    </div>
-                    <div class="check-row">
-                        <div class="spacer">Gender:</div>
-                        <label><input type="radio" id="male" name="gender" value="male"> Male</label>
-                        <label><input type="radio" id="female" name="gender" value="female"> Female</label>
-                    </div>
-                    <div class="form-row">
-                        <label for="fav">Have you tried Filipino Food?</label>
-                        <select id="fav" name="favclass">
-                            <option disabled hidden selected>Choose one</option>
-                            <option value="yes">YES</option>
-                            <option value="no">NO</option>
-                        </select>
-                    </div>
-                    <div class="form-row">
-                        <div class="name">If yes, what Filipino Food have you tried? (check all that apply)</div>
-                        <input type="checkbox" id="food1" name="adobo" value="adobo">
-                        <label for="food1"> Adobo </label>
-                        <input type="checkbox" id="food2" name="sinigang" value="sinigang">
-                        <label for="food2"> Sinigang </label>
-                        <input type="checkbox" id="food3" name="bulalo" value="bulalo">
-                        <label for="food3"> Bulalo </label><br>
-                    </div>
-                    <div class="form-row">
-                        <div class="spacer"></div>
-                        <input type="submit" id="submit" value="Finish?">
-                    </div>
-                </fieldset>
+
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <div class="option">
+                            <label><input type="radio" name="gender" value="male"> Male</label>
+                        </div>
+                        <div class="option">
+                            <label><input type="radio" name="gender" value="female"> Female</label>
+                        </div>
+                    </fieldset>
+
+                    <label for="tried">Have you tried Filipino Food?</label>
+                    <select id="tried" name="triedfood">
+                        <option disabled hidden selected>Choose one</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                        <option value="notsure">Not Sure</option>
+                    </select>
+
+                    <fieldset>
+                        <legend>What Category interest you the most?</legend>
+                        <div class="option">
+                            <label><input type="checkbox" name="category" value="traditional"> Traditional Food</label>
+                        </div>
+                        <div class="option">
+                            <label><input type="checkbox" name="category" value="street"> Street Food</label>
+                        </div>
+                        <div class="option">
+                            <label><input type="checkbox" name="category" value="dessert"> Dessert</label>
+                        </div>
+                    </fieldset>
+
+                    <label for="event-date">Select a date</label>
+                    <input type="date" id="event-date" name="event-date">
+
+                    <label for="m">Additional comment</label>
+                    <textarea id="m" name="m" placeholder="Share your thoughts here..."></textarea>
+
+                    <button type="submit">Submit</button>
                 </fieldset>
             </form>
         </main>
