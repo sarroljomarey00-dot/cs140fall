@@ -381,7 +381,7 @@ footer {
     margin: 0;
 }
 
-footer a {
+.text-color{
     color: white;
     display: flex;
     justify-content: center;
