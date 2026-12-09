@@ -266,7 +266,8 @@ main>h3 {
     font-size: 26px;
 }
 
-.street-card {
+.street-card,
+.dessert-card {
     display: flex;
     flex-direction: column;
     flex: 0 1 calc(33.333% - 25px);
@@ -281,7 +282,8 @@ main>h3 {
     box-shadow: 5px 6px 3px #0B0B0B;
 }
 
-.street-card img {
+.street-card img,
+.dessert-card img {
     width: 100%;
     height: 250px;
     object-fit: cover;
@@ -289,8 +291,17 @@ main>h3 {
     border-radius: 8px;
 }
 
-.street-card figcaption {
+.street-card figcaption,
+.dessert-card figcaption {
     font-size: 20px;
+}
+
+aside .background-color{
+    background-color: #800020;
+    border: 3px solid #0B0B0B;
+    color: #f4C430;
+    border-radius: 8px;
+    margin: 25px;
 }
 
 .traditional-card {
@@ -651,7 +662,8 @@ button:hover{
         font-size: 1.3rem;
     }
 
-    .street-card {
+    .street-card,
+    .dessert-card {
         flex: 1 1 100%;
         max-width: 100%;
         padding: 12px;
