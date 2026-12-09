@@ -578,6 +578,11 @@ button:hover{
     color: #0B0B0B;
 }
 
+.frame-position{
+    width: 560px;
+    height: 315px;
+}
+
 @media (max-width: 600px) {
     .web-header {
         display: block;
